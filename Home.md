@@ -35,3 +35,8 @@ x86_64-w64-mingw32-g++ -I"%JAVA_HOME%\include" -I"%JAVA_HOME%\include\win32" -sh
 RUN:
 ======
 java HelloJNI.class
+
+
+Reference:
+=================
+1. https://www3.ntu.edu.sg/home/ehchua/programming/java/JavaNativeInterface.html#zz-2.2
